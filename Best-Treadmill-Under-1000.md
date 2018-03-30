@@ -1,3 +1,5 @@
+Best Treadmill Under 1000 - Which Is the Cheapest Pick?
+
 Gone are the days that gym is the only place for those who want to work out and stay fit and healthy. Why? Well, it is because the home gym is becoming more and more popular these days. And one essential equipment to consider is the treadmill. Can you imagine a gym without a treadmill? I don’t think so! Well, let us choose the best treadmill under 1000 for your home gym now!
 
 ![](https://i.pinimg.com/originals/fb/f7/bc/fbf7bc16731e5d4dd4c57e279c855d0d.jpg)
